@@ -61,12 +61,12 @@ class _MyHomePageState extends State<MyHomePage> {
     setState(() {
       _counter++;
       if(_counter > 10) {
-        _counter = 0;
+        _counter = 1;
       }
 
-      _text = "Ganjil: ";
-      for(int i = 0; i <= _counter; i++) {
-        if(i % 2 != 0) {
+      _text = "Genap: ";
+      for(int i = 1; i <= _counter; i++) {
+        if(i % 2 == 0) {
           _text += '${i}, ';
         }
       }
