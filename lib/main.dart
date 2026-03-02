@@ -55,12 +55,19 @@ class MyHomePage extends StatefulWidget {
 
 class _MyHomePageState extends State<MyHomePage> {
   int _counter = 0;
+  String _text = "Ganjil";
 
   void _incrementCounter() {
     setState(() {
       _counter++;
       if(_counter > 10) {
         _counter = 1;
+      }
+
+      if(_counter%2 == 0) {
+        _text = "Genap";
+      } else {
+        _text = "Ganjil";
       }
     });
   }
@@ -106,6 +113,10 @@ class _MyHomePageState extends State<MyHomePage> {
             Text(
               '$_counter',
               style: Theme.of(context).textTheme.headlineMedium,
+            ),
+            Text(
+              _text,
+              style: Theme.of(context).textTheme.headlineLarge,
             ),
           ],
         ),
