@@ -55,20 +55,27 @@ class MyHomePage extends StatefulWidget {
 
 class _MyHomePageState extends State<MyHomePage> {
   int _counter = 0;
-  String _text = "Ganjil";
+  int _divcount = 0;
+  String _text = "Prima: ";
 
   void _incrementCounter() {
     setState(() {
       _counter++;
       if(_counter > 10) {
         _counter = 1;
+        _text = "Prima: ";
       }
 
-      _text = "Genap: ";
-      for(int i = 1; i <= _counter; i++) {
-        if(i % 2 == 0) {
-          _text += '${i}, ';
+      _divcount = 0;
+
+      for(int i = 1; i <= _counter; i++){
+        if(_counter % i == 0) {
+          _divcount++;
         }
+      }
+
+      if(_divcount == 2) {
+        _text += '${_counter}, ';
       }
     });
   }
