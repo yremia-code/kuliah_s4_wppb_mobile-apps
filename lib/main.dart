@@ -40,6 +40,20 @@ class DetailScreen extends StatelessWidget {
               ), // Text
             ), // Container for title
             Container(
+              margin: const EdgeInsets.symmetric(vertical: 16.0),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                children: <Widget>[
+                  Column(
+                    children: const <Widget> [
+                      Icon(Icons.calendar_today),
+                      Text('Open EveryDay'),
+                    ], // Widget detail icon
+                  ), // Column
+                ],
+              ), // Row
+            ), // Container for icon
+            Container(
               padding: const EdgeInsets.all(16.0),
               child: const Text(
                 "Museum inside a decommissioned Russian war submarine with tours & an adjacent park with cafes."
@@ -50,7 +64,7 @@ class DetailScreen extends StatelessWidget {
                 textAlign: TextAlign.center,
                 style: TextStyle(fontSize: 16.0),
               ),
-            ),
+            ), // Container for description
           ], // <Widget>[]
         ), // Column
       ), // Safe Area
