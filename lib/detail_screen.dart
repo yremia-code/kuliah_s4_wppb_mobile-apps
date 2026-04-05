@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:wppb/model/tourism_place.dart';
 
 class DetailScreen extends StatelessWidget {
-  const DetailScreen({Key? key}) : super(key: key);
+  const DetailScreen({Key? key, required this.place}) : super(key: key);
+
+  final TourismPlace place;
 
   @override
   Widget build(BuildContext context) {
@@ -10,13 +13,13 @@ class DetailScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: <Widget>[
-            Image.asset('assets/images/submarine.jpg'), // Image
+            Image.asset(place.imageAsset), // Image
             Container(
               margin: const EdgeInsets.only(top: 16.0),
-              child: const Text(
-                "Surabaya Submarine Monument",
+              child: Text(
+                place.name,
                 textAlign: TextAlign.center,
-                style: TextStyle(
+                style: const TextStyle(
                   fontSize: 30.0,
                   fontWeight: FontWeight.bold,
                 ), // Text Style
