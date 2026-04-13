@@ -18,7 +18,7 @@ class DetailScreen extends StatelessWidget {
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: 30.0,
-                  fontWeight: FontWeight.bold,
+                  fontFamily: 'Lobster',
                 ), // Text Style
               ), // Text
             ), // Container for title
@@ -60,7 +60,7 @@ class DetailScreen extends StatelessWidget {
                 "You can see KRI Pasopati there, it is a russian whiskey class. "
                 "You can also watch the video about the Indonesian Navy at the building beside the submarine",
                 textAlign: TextAlign.center,
-                style: TextStyle(fontSize: 16.0),
+                style: TextStyle(fontSize: 16.0, fontFamily: 'Oxygen'),
               ),
             ), // Container for description
             Container(
@@ -69,25 +69,38 @@ class DetailScreen extends StatelessWidget {
                 scrollDirection: Axis.horizontal,
                 children: <Widget> [
                   Padding(
-                    padding: const EdgeInsets.all(4.0),
-                    child: Image.network(
+                    padding: EdgeInsets.all(4.0),
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(30.0),
+                      child: Image.network(
                       'https://media-cdn.tripadvisor.com/media/photo-m/1280/16/a9/33/43/liburan-di-farmhouse.jpg',
+                      ),
                     ),
                   ),
                   Padding(
                     padding: const EdgeInsets.all(4.0),
-                    child: Image.asset(
-                        'assets/images/monkasel1.jpg'),
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(30.0),
+                      child: Image.asset(
+                        'assets/images/monkasel1.jpg'
+                      ),
+                    ),
                   ), // Image.asset
                   Padding(
                     padding: const EdgeInsets.all(4.0),
-                    child: Image.asset(
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(30.0),
+                      child: Image.asset(
                         'assets/images/monkasel2.jpg'),
+                    ),
                   ), // Image.asset
                   Padding(
                     padding: const EdgeInsets.all(4.0),
-                    child: Image.asset(
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(30.0),
+                      child: Image.asset(
                         'assets/images/monkasel3.jpg'),
+                    ),
                   ), // Image.asset
                 ],
               ),
