@@ -31,8 +31,23 @@ class DetailScreen extends StatelessWidget {
                     children: const <Widget>[
                       Icon(Icons.calendar_today),
                       Text('Open EveryDay'),
-                    ], // Widget detail icon
-                  ), // Column
+                    ],
+                    // Widget detail icon
+                  ),
+                  Column(
+                    children: const <Widget>[
+                      Icon(Icons.schedule),
+                      Text('08.00 - 16.00')
+                    ],
+                    // Widget detail icon
+                  ),// Column
+                  Column(
+                    children: const <Widget>[
+                      Icon(Icons.attach_money),
+                      Text('Rp10.000,-')
+                    ],
+                    // Widget detail icon
+                  ),
                 ],
               ), // Row
             ), // Container for icon
