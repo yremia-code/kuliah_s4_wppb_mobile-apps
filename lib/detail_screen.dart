@@ -25,7 +25,7 @@ class DetailScreen extends StatelessWidget {
             Container(
               margin: const EdgeInsets.symmetric(vertical: 16.0),
               child: Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                mainAxisAlignment: MainAxisAlignment.spaceAround,
                 children: <Widget>[
                   Column(
                     children: const <Widget>[
